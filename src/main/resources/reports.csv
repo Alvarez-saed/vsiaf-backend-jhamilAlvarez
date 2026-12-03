@@ -1,0 +1,40 @@
+REPORTNAME;CONTENTS;MODTYPE;NOTES;CB1;CB2;CB3;CB4;CB5;CB6;CB7;CB8;CB9;CB10;CB11;CB12;CB13;CB14;CB15;CB16;CB17;CB18;CB19;CB20;CB21;CB22;CB23;CB24;CB25;CB26;CB27;CB28
+rep7;Reporte de Oficinas con sus Responsables;oficinas;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep14a;Reporte de Grupos y Auxiliares contables;grupos;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep9;Activos dados de baja;reval;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep11;Reporte de Indices UFV;tipcamb;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep6;Resumen de Activos Fijos por Grupo;Rep_cont;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep1;Inventario ordenado por Ccdigo de Activo;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep2;Inventario ordenado por Grupo Contable;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep3;Inventario ordenado por Grupo y Auxiliar Contable;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep4;Inventario ordenado por Oficina;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep5;Inventario ordenado por Oficina y Responsable;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep6;Resumen de Activos Fijos por Grupo;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep7;Detalle de Responsables por Oficina;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep8;Reporte de Transferencia de Activos;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep9;Reporte Historico de Activos dados de Baja;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep10;Inventario de Activos Fijos por Grupo Contable;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep11;Reporte de Indices UFV;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep12;Reporte Historico de Activos Revaluados;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep13;Asignacion Individual de Bienes;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep1;Inventario ordenado por Código de Activo;Calcula;;Codigo;Descripcion;Costo Historico;Costo Migrado;Dia Migracion;Mes Migracion;Año Migracion;Dia Historico;Mes Historico;Año Historico;R;Costo Final Act;Depreciacion Gestion;Dep Acumulada total;Valor Neto;Grupo Contable;Aux de grupo;Oficina;Responsable;Rube;;;;;;;;
+rep2;Inventario ordenado por Grupo Contable;Calcula;;Codigo;Descripcion;Costo Historico;Costo Migrado;Dia Migracion;Mes Migracion;Año Migracion;Dia Historico;Mes Historico;Año Historico;Indice UFV;R;Vida Util;Depreciacion %;Dias Consumidos;Fact. Actualizado;Costo Total Act;Dep Total Acumulada;Valor Neto;Aux de Grupo;Oficina;Responsable;;;;;;
+rep3;Inventario ordenado por Grupo y Auxiliar Contable;Calcula;;Codigo;Descripcion;Costo Historico;Costo Migrado;Dia Migracion;Mes Migracion;Año Migracion;Dia Historico;Mes Historico;Año Historico;Indice UFV;Vida Util;Depreciacion %;Dias Consumidos;Factor Actualizacion;Costo total Act;Dep Total Acumulado;Valor Neto;Oficina;Responsable;;;;;;;;
+rep4;Inventario ordenado por Oficina;Calcula;;Coidgo;Descripcion;Costo Historico;Costo Migrado;Dia Migracion;Mes Migracion;Año Migracion;Dia Historico;Mes Historico;Año Historico;Costo Total Act;Dep Acumulada Total;Valor Neto;Grupo Contable;Auxiliar de grupo;Responsable;Observacion;;;;;;;;;;;
+rep5;Inventario ordenado por Oficina y Responsable;Calcula;;Codigo;Descripcion;Costo Historico;Costo Migrado;Dia Migracion;Mes Migracion;Año Migracion;Dia Historico;Mes Historico;Año Historico;Costo Total Act;Dep Acumulada Total;Valor Neto;Grupo Contable;Auxialiar de Grupo;Observaciones;;;;;;;;;;;;
+rep6;Resumen de Activos Fijos por Grupo;Calcula;;Grupo Contable;Cantidad;Vida Util;Costo Historico;Costo Act Inicial;Dep Acumulada total;Valor Neto Inicial;Actualizacion Gestion;Act Dep Acumulada;Dep Acumulada;Valor Neto;;;;;;;;;;;;;;;;;
+rep7;Detalle de Responsables por Oficina;Calcula;;Codigo;Oficina;Observaciones;Codigo;Nombre Responsable;Cargo;;;;;;;;;;;;;;;;;;;;;;
+rep8;Reporte de Transferencia de Activos;Calcula;;Codigo;Descripcion;Oficinas;Historial del Activo;Responsable;Fecha  Transferencia;;;;;;;;;;;;;;;;;;;;;;
+rep9;Reporte Historico de Activos dados de Baja;Calcula;;Resolucion;Motivo;Descripcion;Codigo;Descripcion;dia_his;mes_his;ano_his;Costo Actual;Dep Acumulada ini;Valor Neto Inicial;Vida Util;dia_baja;mes_baja;año_baja;Indice UFV;UFV Baja;Factor Act;Costo Total Act;Depreciacion %;Dias;Depreciacion Gestion;Dep Acumulada;Valor Neto;Grupo contable;Oficina;Aux de Grupo;Responsable
+rep10;Inventario de Activos Fijos por Grupo Contable;Calcula;;Codigo;Descripcion;dia_migrado;mes_migrado;año_migrado;dia_historico;mes_historico;año_historico;Rev;Indice UFV;Costo Historico;Dep Acumulada ini;Vida Util Residual;Factor Act;Act Gestion;Costo Actualizado;Depreciacion %;Dias;Dep Gestion;Act Depreciacion acu;Dep Acumulada Total;Valor Neto;Dar Revaluo o Baja;;;;;
+rep11;Reporte de Indices UFV;Calcula;;Dia;Mes;Año;Indice UFV;Observacion;;;;;;;;;;;;;;;;;;;;;;;
+rep12;Reporte Historico de Activos Revaluados;Calcula;;Codigo;Descripcion;Dia;Mes;Año;Costo;UFV;Vida Util;dia_revaluo;mes_revaluo;año_revaluo;calculo1;calculo2;calculo3;Nueva Vida Util;UFV;Factor Actualizado;Costo Actualizado;Depreciacion %;Dias;Dep Gestion;Dep Acumulada;Valor Neto;Resolucion;Observacion;;;
+rep13;Asignacion Individual de Bienes;Calcula;;Responsable;Oficina;CI;Codigo;Descripcion;Desc. Activo;Estado;;;;;;;;;;;;;;;;;;;;;
+rep14;Reporte de Bajas por Error de Transcripción;Activfij;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+rep14;Reporte de Bajas por Error de Transcripción;Calcula;;Codigo;Descripcion;Costo;dia;mes;año;Vida Util;R;dia_baja;mes_baja;año_baja;Resolucion;Dep Acumulada;Actualiza;Motivo de Baja;Grupo Contable;Aux de Grupo;;;;;;;;;;;
+rep15;Resumen de Activos Fijos Ordenador por Grupo;Calcula;;Grupo Contable;Cant Inicial;Costo Act Inicial;Dep Acumulada ini;Valor Neto ini;Costo Altas/Rev;Costo Bajas;Baja Dep Acumulada;Actualizacion gestion;Dep Gestion;Act Dep Acumulada;Cant Bajas;Cant Altas;Cant Neta;Act de Bajas;Dep de Bajas;Act Dep Acumulada;Costo total de Grupo;Depreciacion Acu;Valor Neto;;;;;;;;
+rep16;Acta de Devolucion de Bienes;Calcula;;Codigo;Nombre Responsable;Nombre Oficina;CI;Nombre Auxiliar;Descripción;Observación;;;;;;;;;;;;;;;;;;;;;
+rep10i;Incorporacion de Activos;Cont;;Partida;Descripcion;Grupo Contable;Codigo;Descripcion;Costo Historico;Dia incorporacion;Mes incorporacion;Año incorporacion;Rev;UFV;Costo;Dep Acumulada;Vida Util;Factor Act Gestion;Act Gestion;Costo Actualizado;Costo Act Inicial;Depreciacion %;Dias Consumidos;Dep Gestion;Dep Acumulada;Valor Neto;Dar reval o baja;;;;
+reval_r;Revaluos por PArtida;Cont;;Partida;Descripcion;Codigo;Descripcion;Dia;Mes;Año;costo;Dep Acu Inicial;Valor Neto Inicial;UVF;Vida Util;Dia realuo;Mes revaluo;Año revaluo;Calculo1;Calculo2;Calculo3;UFV;Factor Actual;Costo Actual;Depreciacion %;Dias;Depreciacion Gestion;Depreciacion Acu;Valor Neto;Resolucion;Nueva Vida Util
+rep_par;Grupo de Gasto;Cont;;Partida;Descripcion;Nombre;Codigo;;;;;;;;;;;;;;;;;;;;;;;;
+rep17;Inventario ordenado por Grupo Contable y Organismo;Calcula;;Codigo;Cod. Adicional;Descripcion;Costo Act. Final;Valor Neto Final;Org. Financiador;Codigo Rube;Nro Convenio;;;;;;;;;;;;;;;;;;;;
